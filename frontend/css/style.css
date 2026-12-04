@@ -38,11 +38,29 @@ h1 {
   transition: 0.3s;
 }
 
+.tabela-container {
+  background-color: #1b1e23;
+  border: 1px solid #c2b280;
+  width: 100%;
+  padding: 15px;
+  transition: 0.3s;
+}
+
+td {
+  padding: 10px;
+  text-align: center;
+}
+
 #foto {
   width: 250px;
   height: 200px;
 }
 
+.imagem-produto {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
 .card h2 {
   color: #c2b280;
   font-size: 1.1rem;
@@ -55,7 +73,7 @@ h1 {
   margin: 10px 0;
 }
 
-button {
+button, #fechar-dialog, #abrir-dialog {
   width: 100%;
   padding: 8px;
   background-color: transparent;
@@ -68,6 +86,16 @@ button {
 
 button:hover {
   background-color: #76ff03;
+  color: #1b1e23;
+  border-color: #76ff03;
+}
+#abrir-dialog:hover{
+    background-color: #76ff03;
+  color: #1b1e23;
+  border-color: #76ff03;
+}
+#fechar-dialog:hover{
+    background-color: #76ff03;
   color: #1b1e23;
   border-color: #76ff03;
 }
@@ -84,4 +112,38 @@ nav a:hover {
 }
 span {
   color: #c2b280;
+}
+#buscar-produto {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #c2b280;
+  background-color: #1b1e23;
+  color: #e6e2d3;
+}
+
+#gerenciar-produto h2{
+  text-align: center;
+    margin-bottom: 30px;
+}
+#dialog-produto{
+    width: 90%;
+    max-width: 600px;
+    max-height: 85vh;
+    overflow-y: auto;
+    margin: auto;
+    background-color: #2B2C27;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.form-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.campo{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
 }
