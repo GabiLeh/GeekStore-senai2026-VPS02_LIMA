@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Courier New', Courier, monospace;
+}
+body {
+  background: linear-gradient(180deg, #2b303a 0%, #4a4438 100%);
+  color: #e6e2d3;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  border-bottom: 2px solid #c2b280;
+  padding-bottom: 15px;
+  margin-bottom: 30px;
+}
+
+h1 {
+  color: #c2b280;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.catalogo {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background-color: #1b1e23;
+  border: 1px solid #c2b280;
+  width: 280px;
+  padding: 15px;
+  transition: 0.3s;
+}
+
+#foto {
+  width: 250px;
+  height: 200px;
+}
+
+.card h2 {
+  color: #c2b280;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.preco {
+  color: #76ff03;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+button {
+  width: 100%;
+  padding: 8px;
+  background-color: transparent;
+  color: #c2b280;
+  border: 1px solid #c2b280;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #76ff03;
+  color: #1b1e23;
+  border-color: #76ff03;
+}
+a, li {
+  display: inline;
+  text-align: center;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #c2b280;
+  transition: color 0.3s ease;
+}
+nav a:hover {
+  color: #e6e2d3;
+}
+span {
+  color: #c2b280;
+}
