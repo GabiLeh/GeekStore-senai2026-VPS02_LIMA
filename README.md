@@ -1,7 +1,7 @@
 # DEBRIS
 Atividade avaliativa do SENAI (2026, 2º Semestre) sobre um site conectado à um banco de dados feito e conectado com mySQL + XAMPP + Node.js.
 
-<dialog><summary><h2> COMO USAR</h2></summary>
+<details><summary><h2> COMO USAR</h2></summary>
 
 ## INSTALAÇÃO E EXECUÇÃO
 
@@ -16,7 +16,7 @@ Atividade avaliativa do SENAI (2026, 2º Semestre) sobre um site conectado à um
 5. A API estará disponível em: `http://localhost:3000`
 
 6. Abra o arquivo `frontend/index.html` no navegador para acessar a loja.
-</dialog>
+</details>
 
 ## TECNOLOGIAS UTILIZADAS
 
