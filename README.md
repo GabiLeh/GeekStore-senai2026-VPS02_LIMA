@@ -11,9 +11,9 @@ Atividade avaliativa do SENAI (2026, 2º Semestre) sobre um site conectado à um
 
 3. Acesse o terminal a partir do seguinte comando: `crtl + '`
 
-4. Instale as dependências: `npm install express cors mysql2`
+4. Instale as dependências com o comando: `npm install express cors mysql2`
 
-5. Execute o seguinte comando no terminal: `node backend/server.js`
+5. Após executar o comando anterior, execute o seguinte comando: `node backend/server.js`
 
 6. A API estará disponível em: `http://localhost:3000`
 
