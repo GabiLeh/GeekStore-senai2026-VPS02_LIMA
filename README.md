@@ -1,5 +1,35 @@
 # DEBRIS
 Atividade avaliativa do SENAI (2026, 2º Semestre) sobre um site conectado à um banco de dados feito e conectado com mySQL + XAMPP + Node.js.
+
+<dialog><summary><h2> COMO USAR</h2></summary>
+
+## INSTALAÇÃO E EXECUÇÃO
+
+1. Clone o repositório: `git clone https://github.com/GabiLeh/GeekStore-senai2026-VPS02_LIMA.git`
+
+2. Acesse o VS Code
+
+3. Instale as dependências: `npm install express cors mysql2`
+
+4. Execute o seguinte comando no terminal: `node backend/server.js`
+
+5. A API estará disponível em: `http://localhost:3000`
+
+6. Abra o arquivo `frontend/index.html` no navegador para acessar a loja.
+</dialog>
+
+## TECNOLOGIAS UTILIZADAS
+
+* HTML5
+* CSS3
+* JavaScript
+* Node.js
+* Express
+* MySQL2
+* Cors
+* Visual Studio Code
+* ThunderCliente
+
 ## SITE
 ### ÍNICIO
 <img src="documentacao/prints/iniciodebris.png">
