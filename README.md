@@ -9,13 +9,15 @@ Atividade avaliativa do SENAI (2026, 2º Semestre) sobre um site conectado à um
 
 2. Acesse o VS Code
 
-3. Instale as dependências: `npm install express cors mysql2`
+3. Acesse o terminal a partir do seguinte comando: `crtl + '`
 
-4. Execute o seguinte comando no terminal: `node backend/server.js`
+4. Instale as dependências: `npm install express cors mysql2`
 
-5. A API estará disponível em: `http://localhost:3000`
+5. Execute o seguinte comando no terminal: `node backend/server.js`
 
-6. Abra o arquivo `frontend/index.html` no navegador para acessar a loja.
+6. A API estará disponível em: `http://localhost:3000`
+
+7. Abra o arquivo `frontend/index.html` no navegador para acessar a loja.
 </details>
 
 ## TECNOLOGIAS UTILIZADAS
