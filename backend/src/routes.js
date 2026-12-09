@@ -11,6 +11,6 @@ router.get('/',rotaInicial)
 router.get('/listar', Produto.listar)
 router.post('/cadastrar', Produto.cadastrar)
 router.put('/atualizar/:id', Produto.atualizar)
-router.delete('/deletar/:id', Produto.deletar)
+router.delete('/excluir/:id', Produto.excluir)
 
 module.exports = router

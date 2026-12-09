@@ -19,3 +19,15 @@ Atividade avaliativa do SENAI (2026, 2º Semestre) sobre um site conectado à um
 #### EXCLUIR
 <img src="documentacao/prints/adminexclusao.png">
 
+## TESTES
+### LISTAR
+<img src="documentacao/prints/listar.png">
+
+### CADASTRAR
+<img src="documentacao/prints/cadastrar.png">
+
+### ATUALIZAR
+<img src="documentacao/prints/atualizar.png">
+
+### EXCLUIR
+<img src="documentacao/prints/excluir.png">

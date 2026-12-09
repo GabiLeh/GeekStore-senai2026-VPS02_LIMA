@@ -83,7 +83,7 @@ const atualizar = (req, res) => {
     })
 }
 
-const deletar = (req, res) => {
+const excluir = (req, res) => {
     const id = Number(req.params.id)
 
     if (!Number.isInteger(id) || id <= 0) {
@@ -108,5 +108,5 @@ module.exports = {
     listar,
     cadastrar,
     atualizar,
-    deletar
+    excluir
 }
